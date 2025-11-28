@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		C09D19CF2ED9F8BB0088CBDD /* Contact Keeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Contact Keeper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C09D19DC2ED9F8BC0088CBDD /* Contact KeeperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Contact KeeperTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C09D19E62ED9F8BC0088CBDD /* Contact KeeperUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Contact KeeperUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C09D19CF2ED9F8BB0088CBDD /* Self Serve Contact Keeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Self Serve Contact Keeper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C09D19DC2ED9F8BC0088CBDD /* Self Serve Contact KeeperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Self Serve Contact KeeperTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C09D19E62ED9F8BC0088CBDD /* Self Serve Contact KeeperUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Self Serve Contact KeeperUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -85,9 +85,9 @@
 		C09D19D02ED9F8BB0088CBDD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C09D19CF2ED9F8BB0088CBDD /* Contact Keeper.app */,
-				C09D19DC2ED9F8BC0088CBDD /* Contact KeeperTests.xctest */,
-				C09D19E62ED9F8BC0088CBDD /* Contact KeeperUITests.xctest */,
+				C09D19CF2ED9F8BB0088CBDD /* Self Serve Contact Keeper.app */,
+				C09D19DC2ED9F8BC0088CBDD /* Self Serve Contact KeeperTests.xctest */,
+				C09D19E62ED9F8BC0088CBDD /* Self Serve Contact KeeperUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C09D19CE2ED9F8BB0088CBDD /* Contact Keeper */ = {
+		C09D19CE2ED9F8BB0088CBDD /* Self Serve Contact Keeper */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C09D19F02ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact Keeper" */;
+			buildConfigurationList = C09D19F02ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact Keeper" */;
 			buildPhases = (
 				C09D19CB2ED9F8BB0088CBDD /* Sources */,
 				C09D19CC2ED9F8BB0088CBDD /* Frameworks */,
@@ -110,16 +110,16 @@
 			fileSystemSynchronizedGroups = (
 				C09D19D12ED9F8BB0088CBDD /* Contact Keeper */,
 			);
-			name = "Contact Keeper";
+			name = "Self Serve Contact Keeper";
 			packageProductDependencies = (
 			);
 			productName = "Contact Keeper";
-			productReference = C09D19CF2ED9F8BB0088CBDD /* Contact Keeper.app */;
+			productReference = C09D19CF2ED9F8BB0088CBDD /* Self Serve Contact Keeper.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C09D19DB2ED9F8BC0088CBDD /* Contact KeeperTests */ = {
+		C09D19DB2ED9F8BC0088CBDD /* Self Serve Contact KeeperTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C09D19F32ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact KeeperTests" */;
+			buildConfigurationList = C09D19F32ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact KeeperTests" */;
 			buildPhases = (
 				C09D19D82ED9F8BC0088CBDD /* Sources */,
 				C09D19D92ED9F8BC0088CBDD /* Frameworks */,
@@ -133,16 +133,16 @@
 			fileSystemSynchronizedGroups = (
 				C09D19DF2ED9F8BC0088CBDD /* Contact KeeperTests */,
 			);
-			name = "Contact KeeperTests";
+			name = "Self Serve Contact KeeperTests";
 			packageProductDependencies = (
 			);
 			productName = "Contact KeeperTests";
-			productReference = C09D19DC2ED9F8BC0088CBDD /* Contact KeeperTests.xctest */;
+			productReference = C09D19DC2ED9F8BC0088CBDD /* Self Serve Contact KeeperTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		C09D19E52ED9F8BC0088CBDD /* Contact KeeperUITests */ = {
+		C09D19E52ED9F8BC0088CBDD /* Self Serve Contact KeeperUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C09D19F62ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact KeeperUITests" */;
+			buildConfigurationList = C09D19F62ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact KeeperUITests" */;
 			buildPhases = (
 				C09D19E22ED9F8BC0088CBDD /* Sources */,
 				C09D19E32ED9F8BC0088CBDD /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				C09D19E92ED9F8BC0088CBDD /* Contact KeeperUITests */,
 			);
-			name = "Contact KeeperUITests";
+			name = "Self Serve Contact KeeperUITests";
 			packageProductDependencies = (
 			);
 			productName = "Contact KeeperUITests";
-			productReference = C09D19E62ED9F8BC0088CBDD /* Contact KeeperUITests.xctest */;
+			productReference = C09D19E62ED9F8BC0088CBDD /* Self Serve Contact KeeperUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C09D19CA2ED9F8BB0088CBDD /* Build configuration list for PBXProject "Contact Keeper" */;
+			buildConfigurationList = C09D19CA2ED9F8BB0088CBDD /* Build configuration list for PBXProject "Self Serve Contact Keeper" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C09D19CE2ED9F8BB0088CBDD /* Contact Keeper */,
-				C09D19DB2ED9F8BC0088CBDD /* Contact KeeperTests */,
-				C09D19E52ED9F8BC0088CBDD /* Contact KeeperUITests */,
+				C09D19CE2ED9F8BB0088CBDD /* Self Serve Contact Keeper */,
+				C09D19DB2ED9F8BC0088CBDD /* Self Serve Contact KeeperTests */,
+				C09D19E52ED9F8BC0088CBDD /* Self Serve Contact KeeperUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		C09D19DE2ED9F8BC0088CBDD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C09D19CE2ED9F8BB0088CBDD /* Contact Keeper */;
+			target = C09D19CE2ED9F8BB0088CBDD /* Self Serve Contact Keeper */;
 			targetProxy = C09D19DD2ED9F8BC0088CBDD /* PBXContainerItemProxy */;
 		};
 		C09D19E82ED9F8BC0088CBDD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C09D19CE2ED9F8BB0088CBDD /* Contact Keeper */;
+			target = C09D19CE2ED9F8BB0088CBDD /* Self Serve Contact Keeper */;
 			targetProxy = C09D19E72ED9F8BC0088CBDD /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -395,9 +395,22 @@
 				DEVELOPMENT_TEAM = 3X3F6UJ44H;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = YES;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "  Contact Keeper needs camera access to add to your contact card.\n";
+				INFOPLIST_KEY_NSContactsUsageDescription = " Contact Keeper needs Contacts access to save your contact card.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Contact Keeper needs access to your photos to add one to your contact card.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -439,9 +452,22 @@
 				DEVELOPMENT_TEAM = 3X3F6UJ44H;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = YES;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "  Contact Keeper needs camera access to add to your contact card.\n";
+				INFOPLIST_KEY_NSContactsUsageDescription = " Contact Keeper needs Contacts access to save your contact card.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Contact Keeper needs access to your photos to add one to your contact card.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -494,7 +520,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Contact Keeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Contact Keeper";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Self Serve Contact Keeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Self Serve Contact Keeper";
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
@@ -520,7 +546,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Contact Keeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Contact Keeper";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Self Serve Contact Keeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Self Serve Contact Keeper";
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Release;
@@ -578,7 +604,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C09D19CA2ED9F8BB0088CBDD /* Build configuration list for PBXProject "Contact Keeper" */ = {
+		C09D19CA2ED9F8BB0088CBDD /* Build configuration list for PBXProject "Self Serve Contact Keeper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C09D19EE2ED9F8BC0088CBDD /* Debug */,
@@ -587,7 +613,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C09D19F02ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact Keeper" */ = {
+		C09D19F02ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact Keeper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C09D19F12ED9F8BC0088CBDD /* Debug */,
@@ -596,7 +622,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C09D19F32ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact KeeperTests" */ = {
+		C09D19F32ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact KeeperTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C09D19F42ED9F8BC0088CBDD /* Debug */,
@@ -605,7 +631,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C09D19F62ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Contact KeeperUITests" */ = {
+		C09D19F62ED9F8BC0088CBDD /* Build configuration list for PBXNativeTarget "Self Serve Contact KeeperUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C09D19F72ED9F8BC0088CBDD /* Debug */,
